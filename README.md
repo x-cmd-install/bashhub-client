@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 1 | 1 | 0 | 0 | 1 |
-| last180d | 2026-06-17 | 5 | 8 | 1 | 0 | 0 | 23 |
-| 360d | 2025-12-19 | 9 | 16 | 1 | 0 | 0 | 67 |
-| last720d | 2024-12-24 | 9 | 17 | 1 | 0 | 0 | 72 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 0 | 1 | 1 | 0 | 0 | 1 |
+| last180d | 2026-06-18 | 5 | 8 | 1 | 0 | 0 | 23 |
+| 360d | 2025-12-20 | 9 | 16 | 1 | 0 | 0 | 67 |
+| last720d | 2024-12-25 | 9 | 17 | 1 | 0 | 0 | 72 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for bashhub-client lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:29:27Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:53:51Z._
